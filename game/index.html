@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SUNSPILL LAKES</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: #0b5e8c;
+      font-family: 'Trebuchet MS', Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fff8e7;
+    }
+    #game {
+      background-color: #173a4d;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.4);
+      border-radius: 12px;
+      cursor: crosshair;
+      display: block;
+    }
+    .instructions {
+      margin-top: 12px;
+      font-size: 14px;
+      color: #ffd93b;
+      letter-spacing: 0.5px;
+      text-align: center;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div class="instructions">Hold/release to cast, SPACE to hook, hold to reel</div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
